@@ -1,13 +1,13 @@
 # Specifications
 
 1. Read command-line options.
-** main(), parse_keep()
+ * main(), parse_keep()
 2. Find and set target directory to KEEP from options.
-** create_keepdirs()
+ * create_keepdirs()
 3. Find existing directory and compare above target to KEEP.
-** main()
+ * main()
 4. Remove directory if the directory doesn't exist in KEEP target.
-** main()
+ * main()
 
 ## How to keep backup directories
 
@@ -46,15 +46,15 @@ Running date: 2015-08-16
 ## Algorithm
 
 * year
-** reduce "year to keep" to zero
-** set "YYYY/01/01" to keep array.
+ * reduce "year to keep" to zero
+ * set "YYYY/01/01" to keep array.
 * month
-** reduce "month to keep" to zero
-** set "YYYY/MM/01" to keep array.
+ * reduce "month to keep" to zero
+ * set "YYYY/MM/01" to keep array.
 * week
-** reduce "week to keep" to zero
-** also back to suundays.
-** set "YYYY/MM/DD" to keep array.
+ * reduce "week to keep" to zero
+ * also back to suundays.
+ * set "YYYY/MM/DD" to keep array.
 * day
-** reduce "day to keep" to zero
-** set "YYYY/MM/DD" to keep array.
+ * reduce "day to keep" to zero
+ * set "YYYY/MM/DD" to keep array.
